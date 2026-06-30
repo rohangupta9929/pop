@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical</title>
+    <style>
+          body{
+            margin: 0px;
+            padding: 0px;
+        }
+        .nav{
+            position: sticky;
+            top: 0px;
+            z-index: 1;
+            
+        }
+        .nav ul{
+           list-style-type: none;
+           background-color: #0F172A; 
+           overflow: hidden;
+           margin: 0px;
+            height: 60px;
+        }
+        .nav ul li{
+            float: left;
+        }
+        .nav ul li a, .dropbtn, .extra2{
+            display: block;
+            color:white;
+            text-decoration: none;
+            font-size: 28px;
+            margin-top: 5px;
+            margin-right: 30px;
+            padding: 10px;
+        }
+        .nav ul li a:hover{
+            background-color: #0a1a3e; 
+            border-radius: 10px;
+        }
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0F172A; 
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  margin-right: 5px;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {background-color: rgb(154, 152, 152);}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.extra-content {
+  display: none;
+  position: absolute;
+  background-color: #0F172A; 
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.extra-content a {
+  color: black;
+  margin-right: 5px;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.extra-content a:hover {background-color: rgb(154, 152, 152);}
+
+.extra:hover .extra-content {
+  display: block;
+}
+
+
+
+        .home{
+            width: 100%;
+            height: 500px;
+            position: relative;
+            z-index: 0;
+        }
+        .home img{
+            width: 100%;
+            height: 500px;
+        }
+        .text {
+            width: 35%;
+            font-size: 20px;
+            position: absolute;
+            top:30px;
+            left: 30px;
+            color: white;
+            padding: 10px;
+        }
+        .text h1{
+             font-family: "Oswald", sans-serif;
+             font-optical-sizing: auto;
+            color: rgb(247, 235, 235);
+        }
+        .text button{
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: #0EA5E9;
+            padding: 5px;
+
+        }
+
+        /* .about{
+            margin-top: 0px;
+            width: 100%;
+            height: 450px;
+            background-color:#e2f5f5;
+            }
+        .about h1{
+             font-family: "Oswald", sans-serif;
+             font-optical-sizing: auto;
+            padding: 10px;
+            margin-top: 0px;
+            font-size: 40px;
+            color: rgb(72, 72, 72);
+            text-align: center;
+        } */
+        .service{
+            display: flex;
+            font-size: 20px;
+            width: 100%;
+            margin: auto;
+            
+        }
+       
+        .cash{
+            background-color: rgb(254, 252, 252);
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            width: 100%;
+            height: 280px;
+            text-align: center;
+            margin: 30px;
+            padding: 20px;
+        }
+        .cash h2{
+            font-size: 28px;
+            color: black;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .cash i{
+            margin-top: 10px;
+            color: red;
+            font-size: 50px;
+        }
+
+        .pra{
+            line-height: 25px;
+            width: 90%;
+            height: 220px;
+            margin: auto;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .pra button{
+            padding: 12px 24px;
+            margin-top: 5px;
+            background-color: #0EA5E9;
+            border: none;
+            border-radius: 5px;
+        }
+        .pra button a{
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+
+        .doc{
+            display: flex;
+            width: 100%;
+            /* border:2px solid black; */
+            
+        }
+        .docimage{
+            width: 70%;
+            height: 600px;
+            margin: 20px;
+        }
+        .docimage img{
+            border-radius: 50px;
+            width: 100%;
+            height: 600px;
+        }
+        .doctext{
+            width: 100%;
+            font-size: 20px;
+            color: rgb(82, 81, 81);
+            margin: 10px;
+        }
+        .doctext i{
+            color: red;
+        }
+        
+        .doctor{
+            margin-top: 50px;
+            margin-bottom: 50px;
+            text-align: center;
+            font-size: 25px;
+            width: 100%;
+            height: 650px;
+            /* background-color:rgb(244, 244, 244);+
+            
+            */
+        }
+        .doctor h1{
+            color: #304a86;
+        }
+        /* .doctorphoto{
+            margin: auto;
+             width: 95%;
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 20px; 
+        } */
+        .photos{
+            float: left;
+            width: 23%;
+            margin: 15px;
+            height: 400px;
+        }
+        .photos img{
+            width: 100%;
+            height: 400px;
+        }
+        .photos h2{
+            margin-top: 10px;
+            font-size: 25px;
+        }
+        .depart h1{
+            font-size: 40px;
+            text-align: center;
+             color: #304a86;
+        }
+        .department{
+            /* width: 90%; */
+            /* margin: auto; */
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            text-align: center ;
+           
+        }
+        .department2{
+            /* width: 90%; */
+             border: 1px solid black;
+            border-radius: 10px ;
+            margin: 15px;
+            font-size: 20px;
+            padding: 20px;
+        }
+        .department2 img{
+            width: 20%;
+            height: 80px;
+            color: red;
+        }
+        .department2 h2{
+            color: #304a86;
+        }
+        .department2:hover{
+            background-color: rgb(220, 233, 248);
+        }
+
+        .medi{
+            display: flex;
+            display: grid;
+            grid-template-columns: auto auto auto;
+            /* height: 300px; */
+            width: 80%;
+            margin: auto;
+            margin-top: 100px;
+            margin-bottom: 40px;
+            /* position: absolute; */
+        }
+        .Medicine{
+            background-color: rgb(248, 248, 248);
+            /* border: 1px solid black; */
+             box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            border-radius: 15px;
+            margin: 30px;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+            position: relative;
+        }
+        .Medicine:hover{
+            bottom: 10px;
+            /* margin-bottom: 5px; */
+        }
+        .Medicine i{
+            color: red;
+            font-size: 50px;
+        }
+        
+
+
+        .gallerytext{
+            text-align: center;
+            color: #304a86;
+            font-size: 20px;
+        }
+        .gallery{
+            display: flex; 
+        }
+        .gallery2{
+            width: 22%;
+            height: 300px;
+            margin: auto;
+            margin-bottom: 30px;
+        }
+        .gallery2 img{
+            width: 100%;
+            height: 300px;
+        }
+        
+        .Formtext{
+            /* background-color: #f6f6f6; */
+            display: flex;
+            width: 90%;
+            margin: auto;
+            font-size: 20px;
+        }
+        .formbox{
+            display: flex;
+            background-color: #0EA5E9;
+        }
+        .box{
+            margin-right: 100px;
+            border-right:2px solid #0EA5E9;
+        }
+        .but{
+            width: 200px;
+        }
+        .but button{
+            width: 295%;
+            height: 36px;
+            background-color: #0EA5E9;
+            border: none;
+        }
+        .but button a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .footer{
+            background-color: rgb(246, 246, 246);
+            width: 100%;
+            height: 350px;
+        }
+        .heading{
+            text-align: center;
+            color: #304a86;
+            padding: 10px;
+            
+        }
+        .footer h2{
+            color: #304a86;
+        }
+
+        .footlink{
+            font-size: 18px;
+            float: left;
+            width: 30%;
+            margin-right: 20px;
+            margin-left: 50px;
+        }
+        .footlink ul li a{
+            color: black;
+            text-decoration: none;
+
+        }
+        .our-department{
+            font-size: 18px;
+            float: left;
+            width: 30%;
+            margin-right: 20px;
+        }
+        .contact{
+            font-size: 18px;
+            float: left;
+            width: 30%;
+            margin-right: 20px;
+        }
+        .contact i{
+            color: #304a86;
+            margin: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+     <Div class="nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="extra">
+                <a href="#" class="extra2">About</a>
+                <div class="extra-content">
+                    <a href="#about">About Hospital</a>
+                    <a href="#about">Emplements</a>
+                    <a href="#about">Our Doctors</a>
+                </div>
+            </li>
+   <!-- <li class="dropdown">
+    <a href="" class="dropbtn">Services</a>
+    <div class="dropdown-content">
+      <a href">Car Service</a>
+      <a href="Wa">Washing Service</a>
+      <a href="E">Engine Service</a>
+      <a href="modific">Modification</a>
+    </div>
+  </li> -->
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </Div>
+
+    <!-- hero section -->
+     <div class="home">
+        <img src="https://static.vecteezy.com/system/resources/previews/012/604/205/large_2x/doctor-icon-virtual-screen-health-care-and-medical-on-background-copy-space-free-photo.jpg" alt="">
+        <div class="text">
+            <h1>Care Plus Hospital</h1>
+            <p>CarePlus Hospital is dedicated to providing high-quality healthcare services with compassion and excellence. Our experienced doctors, modern medical facilities, and patient-focused approach ensure the best possible treatment for every patient. We are committed to improving health, saving lives, and building a healthier community.</p>
+            <button>Book Appointment</button>
+        </div>
+     </div>
+
+     <div class="pra">
+        <h2>Overveiw Of The Best Hospital in Jaipur</h2>
+        <p>CarePlus Hospital is dedicated to providing high-quality healthcare services with compassion and excellence. Our experienced doctors, modern medical facilities, and patient-focused approach ensure the best possible treatment for every patient. We are committed to improving health, saving lives, and building a healthier community.
+        CarePlus Hospital provides trusted and affordable healthcare services for patients of all ages. With experienced doctors, advanced equipment, and a caring staff, we are committed to delivering quality treatment and ensuring the well-being of our community</p>
+        <button><a href="about.html">Know More</a></button>
+     </div>
+
+     
+        <div class="service">
+            <div class="cash">
+                <i aria-hidden="true" class="fas fa-heartbeat"></i>
+                <h2>Specialised Theraphy & Support</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus hic et voluptatibus fuga architecto vero aspernatur repellendus sunt eligendi reprehenderit.</p>
+            </div>
+           
+            <div class="cash">
+                <i aria-hidden="true" class="fas fa-briefcase-medical"></i>
+                <h2>Diagnosis & Investigation</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia delectus, ut tenetur inventore vero fugit magni quam voluptas sequi nesciunt.</p>
+            </div>
+           
+            <div class="cash">
+                <i aria-hidden="true" class="fas fa-file-medical-alt"></i>
+                <h2>Medical Teratment & Surgical</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam earum repudiandae, tenetur assumenda hic sequi est saepe amet facilis culpa?</p>
+            </div>
+        </div>
+
+        <div class="doc">
+            <div class="docimage">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20240912/pngtree-doctor-holding-clipboard-in-hospital-corridor-medical-stock-photo-image_16150320.jpg" alt="">
+            </div>
+            <div class="doctext">
+                <h2>Among the Best Hospital in Jaipur, Doctors at Care Plus Hospital Examine Patients Thoroughly to Make a Diagnosis.</h2>
+                <p>At the Best Hospital in Jaipur,The highly skilled doctors at Jaipur Hospital carefully examine each patient to ensure an accurate diagnosis.</p>
+
+                <h2><i aria-hidden="true" class="fas fa-medkit"></i>Intensive Care unit</h2>
+                <p>Critical Care is for hospital patients with serious health problems who need intensive medical care and monitoring.</p>
+
+                <h2><i aria-hidden="true" class="fas fa-hand-holding-medical"></i>Medical & Surgical</h2>
+                <p>Medical and Surgical procedures aims at providing comprehensive information about the procedures done in Medicine and Surgery.</p>
+                
+                <h2><i aria-hidden="true" class="fas fa-heartbeat"></i>Specialised Supportive Team</h2>
+                <p>The Supportive and Palliative Care Services Team offers specialized medical service for people living with serious illness.</p>
+            </div>
+        </div>
+
+
+        <!-- docotrs photos -->
+        <div class="doctor">
+            <h1>Meet Oue Best Doctor of Care Plus Hospital</h1>
+
+            <div class="doctorphoto">
+                <div class="photos">
+                    <img src="https://plus.unsplash.com/premium_photo-1673953510158-174d4060db8b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aW5kaWFuJTIwZG9jdG9yfGVufDB8fDB8fHww" alt="">
+                    <h2>Dr.Seema Goyal</h2>
+                </div>
+                <div class="photos">
+                    <img src="doctor 2.jpg" alt="">
+                    <h2>Dr.Rakesh</h2>
+                </div>
+                <div class="photos">
+                    <img src="doctor 1.jpg" alt="">
+                    <h2>Dr.Danny</h2>
+                </div>
+                <div class="photos">
+                    <img src="https://i.pinimg.com/736x/7e/91/b7/7e91b721691322422919eec7dc039618.jpg" alt="">
+                    <h2>Dr.Divya</h2>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Department -->
+         <div class="depart"><h1>Our Departments</h1></div>
+        <div class="department">
+            <div class="department2">
+                <img src="ear.png" alt="">
+                <h2>Ear Nose Throat</h2>
+                <p>Otolaryngology is a medical speciality that is mainly focused on the ears, nose and throat.</p>
+            </div>
+            <div class="department2">
+                <img src="Gyno.png" alt="">
+                <h2>Gynaecology & Obstetrics</h2>
+                <p>We also have a team of counselors who can provide support and advice on various</p>
+            </div>
+            <div class="department2">
+                <img src="istockphoto-1263030841-612x612-removebg-preview.png" alt="">
+                <h2>Gastroenterlogy</h2>
+                <p>We offer complete diagnosis,  and treatment of diseases related to</p>
+            </div>
+            <div class="department2">
+              <img src="laparoscopy-healthcare-icon-vector-glyph-260nw-1979346410-removebg-preview.png" alt="">
+              <h2>General And Laparoscopic Surgery</h2>
+              <p>Otolaryngology is a medical speciality that is mainly</p>  
+            </div>
+            <div class="department2">
+                <img src="joint.png" alt="">
+                <h2>Joint Replacement</h2>
+                <p>Otolaryngology is a medical speciality that is mainly focused on the ears, nose and throat</p>
+            </div>
+            <div class="department2">
+                <img src="neurosurgery-surgery-hospital-color-icon-vector-illustration-sign-isolated-symbol-307396271-removebg-preview.png" alt="">
+                <h2>Neurosyrgy & Neurology</h2>
+                <p>It is used to carry out surgical procedures, such as removing a damaged organ or removing</p>
+            </div>
+            <div class="department2">
+                <img src="stick-figure-liner-icon-man-is-playing-soccer-ball-unexpectedly-hit-player-in-head-injury-during-competition-team-sports-isolated-vector-on-white-2S18X28-removebg-preview.png" alt="">
+                <h2>Sports Injury</h2>
+                <p>Treatment depends on the type and severity of injury. Always see your doctor if pain persists</p>
+            </div>
+            <div class="department2">
+                <img src="urology-icon-vector-glyph-260nw-1972187726-removebg-preview.png" alt="">
+                <h2>urology</h2>
+                <p>Urology is a branch of medicine that deals with the problems of the urinary</p>
+            </div>
+         </div>
+
+         <div class="medi">
+         <div class="Medicine">
+            <i class="fa-solid fa-bed"></i>
+            <h2>Intensive Care Unit</h2>
+            <p>Our ICU team understands the importance of immediate care, and that is why our experts offer the best possible and optimal care.</p>
+         </div>
+         <div class="Medicine">
+            <i class="fa-sharp fa-solid fa-house-medical"></i>
+            <h2>Pharmacy</h2>
+            <p>Our state-of-the-art amenities include an affordable and rich pharmacy managed by our multidisciplinary team to ensure convenience.</p>
+         </div>
+         <div class="Medicine">
+            <i aria-hidden="true" class="fas fa-syringe"></i>
+            <h2>Lab Test</h2>
+            <p>A complete set of modern diagnostic labs is available at the hospital for accurate diagnoses. The hospital has sophisticated imaging and radiology equipment.</p>
+         </div>
+         <div class="Medicine">
+            <i aria-hidden="true" class="fas fa-bus"></i>
+            <h2>24*7 Ambulance</h2>
+            <p></p>Jaipur Hospital is a pioneer of modern day emergency care in India. It set up to provide emergency care of uniform quality standards across the country.</p>
+         </div>
+         <div class="Medicine">
+            <i aria-hidden="true" class="fas fa-mug-hot"></i>
+            <h2>Canteen</h2>
+            <p>Jaipur Hospital is all about providing the best possible care while making sure that the patients get good nutrition with healthy meals.</p>
+         </div>
+         <div class="Medicine">
+            <i aria-hidden="true" class="fas fa-hand-holding-heart"></i>
+            <h2>Health Care</h2>
+            <p>Jaipur Hospital offers holistic and quality treatments to the patients with regular health check-ups and personalised follow up treatments.</p>
+         </div>
+        </div>
+         
+        <!-- Gallery -->
+        <div class="gallerytext"><h1>Photos Of Care Plus Hospital</h1>
+         <div class="gallery">
+            <div class="gallery2">
+                <img src="https://cdn.pixabay.com/photo/2016/11/08/05/29/operation-1807543_1280.jpg" alt="">
+            </div>
+            <div class="gallery2">
+                <img src="https://5.imimg.com/data5/IR/WM/GN/SELLER-40482986/hospital-modular-ot-500x500.jpg" alt="">
+            </div>
+            <div class="gallery2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRyqAA9NrDBgvznV1nojlpJlvBHJP6rQcugA&s" alt="">
+            </div>
+            <div class="gallery2">
+                <img src="https://advantecnia.com/wp-content/uploads/2023/07/enfermera-1024x683.jpg" alt="">
+            </div>
+         </div>
+         </div>
+
+
+         <!-- form -->
+          <div class="Formtext">
+            <div class="Form-content" style="width: 50%; margin: 29px; margin-top: 5px;">
+                <h3>With Access to</h3>
+                <h1>24 Hours</h1>
+                <h2>Emergency Asstiance</h2>
+                <p>An emergency number is available, through which you can summon an ambulance service from your home, provided by the Best hospital in Jaipur.</p>
+                <div class="formbox">
+                    <div class="box">
+                        <h3 style="text-align: center; margin: auto; padding: 10px; margin: 5px 50px; color: white ;">Have Any Qurey?<br>Call Now!</h1>
+                    </div>
+                    <div class="box2" >
+                       <h3 style="text-align: center; margin: auto; padding: 10px; margin: 15px 10px; color: white;">0014-5523650</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div style=" width: 50%;" class="form">
+                <form action="">
+                    <h1>Book An Appointment<h1>
+                        <input style=" width: 40%; padding: 10px;" type="text" placeholder="Name*">
+                        <input style=" width: 40%; padding: 10px;" type="email" placeholder="Email*"><br>
+                        <input style="padding: 10px; width: 85%;" type="number" placeholder="PhoneNumber"><br>
+                        <select style="padding: 10px; width: 89%;" name="" id="">
+                            <option value="">Select dept.</option>
+                            <option value="">ENT</option>
+                            <option value="">General Medicine</option>
+                            <option value="">Joint Replacement</option>
+                            <option value="">Urology</option>
+                            <option value="">Neuro Surgery</option>
+                            <option value="">Sports injury</option>
+                            <option value="">Gynaecology</option>
+                            <option value="">Orthopedics</option>
+                            <option value="">Plastic and Cosmatic Surgery</option>
+                        </select><br>
+                        <input style="padding: 10px; width: 86%;" type="text" placeholder="Message"><br>
+                        <div class="but">
+                        <button><a href="">Submit</a></button>
+                        </div>
+                </form>
+
+            </div>
+          </div>
+
+          <!-- footer -->
+           <div class="footer">
+            <div class="heading">
+                <h1>Care Plus Hospital</h1>
+            </div>
+            <div class="footlink">
+                <h2>Useful Links</h2>
+                <ul> 
+                    <li><a href="">About Hospital</a></li>
+                    <li><a href="">Our Doctors</a></li>
+                    <li><a href="">Contact Us</a></li>
+                    <li><a href="">Service</a></li>
+                </ul>
+            </div>
+
+            <div class="our-department">
+                <h2>Our Department</h2>
+                <ul>
+                    <li>Internal Medicince</li>
+                    <li>Gynaecology</li>
+                    <li>Neurosyrgy</li>
+                    <li>Plastice Surgery</li>
+                    <li>ENT</li>
+                    <li>urology</li>
+                    <li>Orthopedics</li>
+                    <li>Physiotherapy</li>
+                </ul>
+            </div>
+
+            <div class="contact">
+                <h2>Contact Us</h2>
+                <p><i class="fa-sharp fa-solid fa-location-dot"></i>S16A 17, Mahaveer Nagar Near Gopalpura Flyover Main &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Tonk Road Jaipur, Rajasthan - 302018</p>
+                <p><i class="fa-solid fa-phone"></i>+91-7563285182</p>
+                <p><i class="fa-solid fa-envelope"></i>careplushospital@gmail.com</p>
+            </div>
+           </div>
+
+
+
+           <!-- home -->
+            <div id="about"></div>
+
+            <!-- contact -->
+            <div id="contact"></div>
+</body>
+</html>
